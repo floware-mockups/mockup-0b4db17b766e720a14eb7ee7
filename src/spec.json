@@ -1,0 +1,314 @@
+{
+  "title": "Gestione delle pratiche allo sportello",
+  "description": "Elenco delle richieste dei cittadini con stato di lavorazione e scadenza, con viste dedicate a nuove pratiche, scadenze imminenti e pratiche concluse.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche allo sportello",
+      "description": "Richieste ricevute e stato aggiornato delle pratiche in lavorazione.",
+      "metrics": [
+        {
+          "label": "Pratiche attive",
+          "value": "18"
+        },
+        {
+          "label": "In attesa",
+          "value": "6"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "8"
+        },
+        {
+          "label": "In scadenza",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2401",
+          "Lumo",
+          "Residenza",
+          "In lavorazione",
+          "18/06/2026"
+        ],
+        [
+          "SP-2402",
+          "Vela",
+          "Certificati",
+          "In attesa",
+          "19/06/2026"
+        ],
+        [
+          "SP-2403",
+          "Nubi",
+          "Tributi",
+          "Da verificare",
+          "20/06/2026"
+        ],
+        [
+          "SP-2404",
+          "Rivo",
+          "Residenza",
+          "In lavorazione",
+          "20/06/2026"
+        ],
+        [
+          "SP-2405",
+          "Timo",
+          "Permessi",
+          "In attesa",
+          "21/06/2026"
+        ],
+        [
+          "SP-2406",
+          "Mira",
+          "Certificati",
+          "Da verificare",
+          "22/06/2026"
+        ],
+        [
+          "SP-2407",
+          "Sola",
+          "Tributi",
+          "In lavorazione",
+          "23/06/2026"
+        ],
+        [
+          "SP-2408",
+          "Piuma",
+          "Permessi",
+          "In attesa",
+          "24/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "nuove-pratiche",
+      "title": "Nuove pratiche",
+      "description": "Richieste appena acquisite, da assegnare o sottoporre a prima verifica.",
+      "metrics": [
+        {
+          "label": "Da assegnare",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Data ricezione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2410",
+          "Lume",
+          "Residenza",
+          "12/06/2026",
+          "Da assegnare"
+        ],
+        [
+          "SP-2411",
+          "Vela",
+          "Permessi",
+          "12/06/2026",
+          "Da verificare"
+        ],
+        [
+          "SP-2412",
+          "Nubi",
+          "Certificati",
+          "13/06/2026",
+          "Da assegnare"
+        ],
+        [
+          "SP-2413",
+          "Rivo",
+          "Tributi",
+          "13/06/2026",
+          "Da verificare"
+        ],
+        [
+          "SP-2414",
+          "Timo",
+          "Residenza",
+          "14/06/2026",
+          "Da assegnare"
+        ],
+        [
+          "SP-2415",
+          "Mira",
+          "Permessi",
+          "14/06/2026",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Data ricezione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-imminenti",
+      "title": "Scadenze imminenti",
+      "description": "Pratiche ordinate per data di scadenza, per facilitare la pianificazione delle attività.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "9"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2401",
+          "Residenza",
+          "18/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "SP-2402",
+          "Certificati",
+          "19/06/2026",
+          "In attesa"
+        ],
+        [
+          "SP-2403",
+          "Tributi",
+          "20/06/2026",
+          "Da verificare"
+        ],
+        [
+          "SP-2404",
+          "Residenza",
+          "20/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "SP-2405",
+          "Permessi",
+          "21/06/2026",
+          "In attesa"
+        ],
+        [
+          "SP-2406",
+          "Certificati",
+          "22/06/2026",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "pratiche-concluse",
+      "title": "Pratiche concluse",
+      "description": "Richieste completate di recente con esito e data di chiusura.",
+      "metrics": [
+        {
+          "label": "Concluse questo mese",
+          "value": "12"
+        },
+        {
+          "label": "Esito positivo",
+          "value": "10"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Esito",
+        "Data chiusura"
+      ],
+      "rows": [
+        [
+          "SP-2381",
+          "Lumo",
+          "Certificati",
+          "Completata",
+          "10/06/2026"
+        ],
+        [
+          "SP-2382",
+          "Vela",
+          "Residenza",
+          "Completata",
+          "10/06/2026"
+        ],
+        [
+          "SP-2383",
+          "Nubi",
+          "Permessi",
+          "Non accolta",
+          "11/06/2026"
+        ],
+        [
+          "SP-2384",
+          "Rivo",
+          "Tributi",
+          "Completata",
+          "11/06/2026"
+        ],
+        [
+          "SP-2385",
+          "Timo",
+          "Certificati",
+          "Completata",
+          "12/06/2026"
+        ],
+        [
+          "SP-2386",
+          "Mira",
+          "Residenza",
+          "Completata",
+          "12/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Servizio",
+        "Esito",
+        "Data chiusura"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
